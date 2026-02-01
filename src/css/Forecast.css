@@ -1,0 +1,92 @@
+.forecast {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.7rem;
+  overflow-x: scroll;
+  padding-bottom: 15px;  
+}
+
+.forecast-day {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  min-width: 90px;
+  align-items: center;
+}
+
+.forecast::-webkit-scrollbar{
+  height: 8px;
+}
+
+.forecast::-webkit-scrollbar-track {
+  background: rgb(0, 0, 0, 0.1);
+  border-radius: 99px;
+}
+
+.forecast::-webkit-scrollbar-thumb {
+  background: rgb(0, 0, 0, 0.15);
+  border-radius: 99px;
+}
+
+.forecast-day img {
+  width: 48px;
+  height: 48px;
+}
+
+.forecast-day .temp{
+  font-size: 1rem;
+}
+
+.forecast-day .day{
+  font-size: 1rem;
+}
+
+.forecast-day .mobile-day{
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobile-forecast-wrapper .forecast {
+    display: flex;
+    gap: 15px;
+    overflow-x: scroll;
+    padding-bottom: 15px;
+  }
+
+  .mobile-forecast-wrapper .forecast .forecast-day {
+    min-width: 90px;
+    background: rgb(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 10px;
+    align-items: center;
+    transition: 0.3s background;
+  }
+
+  .mobile-forecast-wrapper .forecast::-webkit-scrollbar{
+    height: 8px;
+  }
+
+  .mobile-forecast-wrapper .forecast::-webkit-scrollbar-track {
+    background: rgb(0, 0, 0, 0.1);
+    border-radius: 99px;
+  }
+
+  .mobile-forecast-wrapper .forecast::-webkit-scrollbar-thumb {
+    background: rgb(0, 0, 0, 0.15);
+    border-radius: 99px;
+  }
+
+  .forecast-day .day{
+    display: none;
+  }
+
+  .forecast-day .mobile-day{
+    display: block;
+    font-size: 1rem;
+  }
+}

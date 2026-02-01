@@ -1,0 +1,53 @@
+.hourly-forecast {
+  margin-top: 1.2rem;
+  overflow-x: auto;
+}
+
+.hourly-list {
+  display: flex;
+  gap: rem;
+  overflow-x: auto;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  margin-top: 10px;
+  
+}
+
+.hourly-card {
+  min-width: 80px;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  flex: 1;
+
+}
+
+.hourly-card > img{
+  height: 50px;
+  width: 50px;
+}
+
+.hour {
+  font-size: 0.875rem;
+}
+
+.temp {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+
+.hourly-list::-webkit-scrollbar {
+  height: 5px;
+}
+
+.hourly-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 99px;
+}
+
+.hourly-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 99px;
+}

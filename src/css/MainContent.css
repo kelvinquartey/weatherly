@@ -1,0 +1,70 @@
+.main-content {
+  opacity: 0;
+  transform: translateX(60px);
+  transition:
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s ease;
+  transition-delay: 0.15s;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar,
+.main-content {
+  min-width: 0;
+  transition: opacity 0.35s ease,filter 0.35s ease;
+}
+
+
+.weather-conditions-container {
+  display: flex;
+  justify-content:space-between;
+  gap: 20px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.condition-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.condition-item .material-symbols-outlined {
+  font-size: 30px;
+}
+
+.today {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+@media (min-width: 768px) and (max-width: 927px) {
+  .weather-conditions-container {
+    justify-content: space-between;
+  }
+
+  .weather-conditions-container .condition-item {
+    flex: 1 1 auto;
+  }
+
+  .weather-conditions-container .condition-item:nth-child(2),
+  .weather-conditions-container .condition-item:nth-child(4) {
+    flex: 0 0 calc(50% - 10px);
+  }
+}
+
